@@ -28,15 +28,15 @@ I'm **AyoFemi10**, a passionate full-stack developer specializing in **React, Ne
 
 ---
 
-## 📈 GitHub Stats & Activity
+## 📈 GitHub Activity
 
 <div align="center">
 
-![AyoFemi10's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AyoFemi10&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+[![AyoFemi10's GitHub stats](https://github-readme-stats.vercel.app/api?username=AyoFemi10&count_private=true&show_icons=true&theme=tokyonight)](https://github.com/AyoFemi10)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=AyoFemi10&theme=tokyonight&hide_border=false&background=0d1117)
+[![GitHub Streak](https://streak-stats.demolab.com?user=AyoFemi10&theme=tokyonight)](https://github.com/AyoFemi10)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AyoFemi10&layout=compact&theme=tokyonight&hide_border=false&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AyoFemi10&layout=compact&theme=tokyonight)](https://github.com/AyoFemi10)
 
 </div>
 
@@ -77,6 +77,20 @@ I'm **AyoFemi10**, a passionate full-stack developer specializing in **React, Ne
 ✅ **Backend Systems** - Node.js, Express, session management  
 ✅ **Web Hosting** - Deployment and production management  
 ✅ **Database Integration** - Backend persistence layers  
+
+---
+
+## 📊 Repository Overview
+
+<div align="center">
+
+**60+ Public Repositories**
+
+Primary Languages: TypeScript • JavaScript • Python
+
+Focus Areas: Full-Stack Web • Bot Automation • API Development
+
+</div>
 
 ---
 
