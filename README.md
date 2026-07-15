@@ -28,6 +28,20 @@ I'm **AyoFemi10**, a passionate full-stack developer specializing in **React, Ne
 
 ---
 
+## 📈 GitHub Stats & Activity
+
+<div align="center">
+
+![AyoFemi10's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AyoFemi10&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=AyoFemi10&theme=tokyonight&hide_border=false&background=0d1117)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AyoFemi10&layout=compact&theme=tokyonight&hide_border=false&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+
+</div>
+
+---
+
 ## 🎯 Featured Projects
 
 ### 🌐 Production Websites & Platforms
@@ -74,15 +88,6 @@ I'm open to collaborations on:
 - **Bot Development Projects** - WhatsApp and messaging platforms
 - **Open Source Contributions** - Innovation and community
 - **Freelance Projects** - Custom solutions
-
----
-
-## 📈 GitHub Statistics
-
-- **60+ Public Repositories** with diverse technology stacks
-- **Primary Languages**: TypeScript, JavaScript, Python
-- **Focus Areas**: Full-Stack Web Development, Bot Automation, APIs
-- **Active Contributor** to open-source ecosystem
 
 ---
 
