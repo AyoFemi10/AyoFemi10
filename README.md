@@ -1,125 +1,98 @@
-<!-- ✨ ULTRA TECHY GITHUB PROFILE FOR AyoFemi10 ✨ -->
+# 👋 Welcome to My GitHub Profile
 
-<!-- 🔥 Animated Typing Intro -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Exo+2&size=40&duration=3000&pause=700&color=00F7FF&center=true&vCenter=true&width=1000&lines=Hey+I'm+Ayo+Femi+(AyoFemi10)!;Developer+%7C+Bot+Creator+%7C+Automation+Engineer;Welcome+To+My+GitHub+Profile+%F0%9F%94%8C">
-</p>
+I'm **AyoFemi10**, a passionate developer specializing in **bot automation, API development, and full-stack technologies**. I build scalable solutions with a focus on **WhatsApp automation, backend systems, and creative projects**.
 
 ---
 
-<!-- 🌌 NEW TECHY BANNER -->
-<p align="center">
-  <img src="https://i.ibb.co/4nHyn741/AYOMIKUN-MD-Photo-Grid.png"/>
-</p>
+## 🚀 Core Expertise
+
+- **WhatsApp Bot Development** - Multi-device bots with Baileys framework
+- **Backend Development** - Node.js, JavaScript, TypeScript
+- **API Design & Integration** - RESTful APIs and custom integrations
+- **Full-Stack Development** - Frontend to database solutions
+- **Automation & Scripting** - Python, Node.js automation projects
 
 ---
 
-# ⚡ About Me
+## 📊 Technical Stack
 
-💡 Creative developer passionate about bots, automation & digital tools  
-⚙️ Building smart systems for WhatsApp, Telegram & Web  
-🚀 Currently leveling up with **React • Node.js • API Engineering**  
-🔥 Love creating futuristic & interactive code projects  
-⚡ Always exploring, learning & shipping new ideas  
-
----
-
-# 🛠️ Tech Stack 
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,python,html,css,mongodb,firebase,git,github,vscode&theme=dark&perline=7" />
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![MDX](https://img.shields.io/badge/MDX-1B1F24?style=for-the-badge&logo=mdx&logoColor=white)
 
 ---
 
-# 🚀 Featured Projects 
+## 🎯 Featured Projects
 
-## 🔥 AYOMIKUN MD  
-A powerful multi-bot automation engine designed for speed, intelligence & utilities.  
-👉 **Link:** *(https://github.com/AyoFemi10/AYOMIKUN-MD1)*
+### APIs & Backends
+- **[Anime-API](https://github.com/AyoFemi10/Anime-API)** - TypeScript-based anime data API
+- **[ayovn-backend](https://github.com/AyoFemi10/ayovn-backend)** - Backend service for ayovn platform
+- **[robin-backend](https://github.com/AyoFemi10/robin-backend)** - Multi-functional backend system
+- **[crunchyroll-hls](https://github.com/AyoFemi10/crunchyroll-hls)** - HLS streaming integration (Python)
 
-<p align="center">
-  <img src="https://i.ibb.co/4nHyn741/AYOMIKUN-MD-Photo-Grid.png"/>
-</p>
+### WhatsApp Bots (Featured Versions)
+- **[Ayomikun Bot Series](https://github.com/AyoFemi10?q=ayomikun&type=source)** - Multi-version WhatsApp automation
+- **[Aniverse](https://github.com/AyoFemi10/Aniverse)** - Anime-focused WhatsApp bot (TypeScript)
+- **[Gojou-MD](https://github.com/AyoFemi10/Gojou-MD)** - Multi-device WhatsApp bot
+- **[MALVIN-XD](https://github.com/AyoFemi10/MALVIN-XD)** - Advanced WhatsApp management bot
 
----
-
-## 🔥 AYOMIKUN PAIR  
-Smart pairing automation system for efficient user operations.  
-👉 **Link:** *(https://github.com/AyoFemi10/ayomikun-pair)*
-
-<p align="center">
-  <img src="https://i.ibb.co/4nHyn741/AYOMIKUN-MD-Photo-Grid.png"/>
-</p>
-
----
-
-## 🔥 AYOMIKUN TG  
-High-performance Telegram automation bot with advanced features.  
-👉 **Link:** *(https://github.com/AyoFemi10/AYOMIKUN-TG)*
-
-<p align="center">
-  <img src="https://i.ibb.co/4nHyn741/AYOMIKUN-MD-Photo-Grid.png"/>
-</p>
+### Utilities & Tools
+- **[ayonime-app](https://github.com/AyoFemi10/ayonime-app)** - TypeScript anime application
+- **[lumia](https://github.com/AyoFemi10/lumia)** - Kotlin-based utility application
+- **[docs](https://github.com/AyoFemi10/docs)** - MDX documentation project
+- **[hls-proxy](https://github.com/AyoFemi10/hls-proxy)** - HLS streaming proxy service
 
 ---
 
-# 📊 GitHub Power Stats (Dark Cyber Theme)
+## 💡 Specializations
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AyoFemi10&show_icons=true&theme=tokyonight&hide_border=false&bg_color=000000" height="180px"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=AyoFemi10&theme=tokyonight&hide_border=false&background=000000" height="180px"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyoFemi10&layout=compact&theme=tokyonight&hide_border=false&bg_color=000000" height="180px"/>
-
-</div>
+✅ **Bot Framework Expertise** - Baileys, WhatsApp Web integration  
+✅ **Session Management** - Secure pairing and session generation  
+✅ **API Development** - RESTful design patterns and integration  
+✅ **Media Processing** - HLS streaming, file handling  
+✅ **Database Integration** - Backend persistence layers  
+✅ **Version Management** - Iterative development and releases  
 
 ---
 
-# ⚡ Activity Graph
+## 🌐 Connect & Collaborate
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyoFemi10&custom_title=AyoFemi10%20Activity%20Graph&bg_color=000000&color=00FFFF&line=00FFFF&point=FFFFFF&area=true&hide_border=false" />
-</p>
-
----
-
-# 🐍 Cyber Snake   
-<p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" />
-</p>
+I'm open to collaborations on:
+- **Bot Development Projects** - WhatsApp and messaging platforms
+- **Backend Systems** - API and service architecture
+- **Open Source Contributions** - Innovation and community
+- **Freelance Projects** - Custom solutions
 
 ---
 
-# 🌌 3D Contribution Grid
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ArafatFarooqui/ArafatFarooqui/main/profile-3d-contrib/profile-night-rainbow.svg" width="900">
-</p>
+## 📈 GitHub Statistics
+
+- **60+ Public Repositories** with diverse technology stacks
+- **Primary Languages**: TypeScript, JavaScript, Python
+- **Focus Areas**: Automation, APIs, Bot Development
+- **Active Contributor** to bot ecosystem
 
 ---
 
-# 🔮 Badges
+## 🎓 What I'm Currently Exploring
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Developer-00FFFF?style=for-the-badge&logo=github&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bot%20Creator-FF00FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Automation%20Engineer-00FF7F?style=for-the-badge" />
-</p>
-
----
-
-# 📫 Contact  
-📧 **Email:** `emmanuelkelebe@gmail.com`  
-🌐 Website: *Coming soon…*
+- Advanced TypeScript patterns for scalable systems
+- Microservices architecture
+- Streaming media integrations
+- Cross-platform automation
 
 ---
 
-# ✨ Final Message
+## 💬 Let's Talk!
 
-<p align="center">
-  <b><i>“Build boldly. Automate everything. The future is coded by you.”</i></b>
-</p>
+Have an interesting project? Want to collaborate? Feel free to reach out!
+
+📧 **Email:** `emmanuelkelebe@gmail.com`
 
 ---
+
+**Built with passion 🔥 | Open to opportunities 🚀**
