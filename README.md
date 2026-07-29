@@ -11,7 +11,7 @@ I'm **AyoFemi10**, a passionate full-stack developer specializing in **React, Ne
 - **WhatsApp Bot Development** - Multi-device bots with Baileys framework
 - **API Design & Integration** - Custom APIs and third-party integrations
 - **Web Hosting & Deployment** - Production-ready applications
-- **Automation & Scripting** - Python, Node.js automation projects
+- **Automation & Scripting** -   Node.js automation projects
 
 ---
 
@@ -45,25 +45,20 @@ I'm **AyoFemi10**, a passionate full-stack developer specializing in **React, Ne
 ## 🎯 Featured Projects
 
 ### 🌐 Production Websites & Platforms
-- **[AyoHost.site](https://ayohost.site)** - Premium hosting platform built with React & Next.js
-- **[API v1 - AyoMikun Techies](https://apiv1.ayomikuntechies.site)** - Production-grade RESTful API with comprehensive documentation
+- **[AyoHost](https://ayohost.site)** - Premium hosting platform built with React & Next.js
+- **[AyoMovieX - AyoMikun Techies](https://apiv1.ayomikuntechies.site)** - Production-grade RESTful API with comprehensive documentation
 - **[ayonime-app](https://github.com/AyoFemi10/ayonime-app)** - Full-stack anime application (TypeScript)
 
 ### APIs & Backends
-- **[Anime-API](https://github.com/AyoFemi10/Anime-API)** - TypeScript-based anime data API
-- **[ayovn-backend](https://github.com/AyoFemi10/ayovn-backend)** - Production backend service
 - **[robin-backend](https://github.com/AyoFemi10/robin-backend)** - Multi-functional backend system
-- **[crunchyroll-hls](https://github.com/AyoFemi10/crunchyroll-hls)** - HLS streaming integration (Python)
+- **[AyoHost-Backend](https://github.com/AyoFemi10/Ayomikun-Hosting-Backend)** - Bot Hosting Backend
 
 ### WhatsApp Bots & Automation
 - **[Ayomikun Bot Series](https://github.com/AyoFemi10?q=ayomikun&type=source)** - Multi-version WhatsApp automation
-- **[Aniverse](https://github.com/AyoFemi10/Aniverse)** - Anime-focused WhatsApp bot (TypeScript)
-- **[Gojou-MD](https://github.com/AyoFemi10/Gojou-MD)** - Multi-device WhatsApp bot
-- **[MALVIN-XD](https://github.com/AyoFemi10/MALVIN-XD)** - Advanced WhatsApp management bot
+- **[Aniverse](https://github.com/AyoFemi10/Aniverse)** - Anime API using AniWave
 
 ### Web Utilities & Tools
 - **[docs](https://github.com/AyoFemi10/docs)** - Documentation project
-- **[hls-proxy](https://github.com/AyoFemi10/hls-proxy)** - HLS streaming proxy service
 - **[xhypher-movie-hub](https://github.com/AyoFemi10/xhypher-movie-hub)** - Movie streaming hub
 
 ---
@@ -73,10 +68,9 @@ I'm **AyoFemi10**, a passionate full-stack developer specializing in **React, Ne
 ✅ **Modern Frontend** - React, Next.js with TypeScript  
 ✅ **Full-Stack Development** - End-to-end application architecture  
 ✅ **API Architecture** - RESTful design patterns and production deployment  
-✅ **Bot Framework Expertise** - Baileys, WhatsApp Web integration  
+✅ **Bot Framework Expertise** - Baileys, WhatsApp Web integration , Telegram Bot API 
 ✅ **Backend Systems** - Node.js, Express, session management  
 ✅ **Web Hosting** - Deployment and production management  
-✅ **Database Integration** - Backend persistence layers  
 
 ---
 
@@ -86,9 +80,9 @@ I'm **AyoFemi10**, a passionate full-stack developer specializing in **React, Ne
 
 **60+ Public Repositories**
 
-Primary Languages: TypeScript • JavaScript • Python
+Primary Languages: TypeScript • JavaScript 
 
-Focus Areas: Full-Stack Web • Bot Automation • API Development
+Focus Areas: Full-Stack Web • Bot Automation • API Development • Bot Library
 
 </div>
 
@@ -99,7 +93,7 @@ Focus Areas: Full-Stack Web • Bot Automation • API Development
 I'm open to collaborations on:
 - **Full-Stack Web Projects** - React & Next.js applications
 - **API & Backend Development** - Scalable server-side solutions
-- **Bot Development Projects** - WhatsApp and messaging platforms
+- **Bot Development Projects** - Telegram BOT API LIBRARY
 - **Open Source Contributions** - Innovation and community
 - **Freelance Projects** - Custom solutions
 
@@ -120,7 +114,7 @@ I'm open to collaborations on:
 Have an interesting project? Want to collaborate or discuss web development opportunities? Feel free to reach out!
 
 📧 **Email:** `emmanuelkelebe@gmail.com`  
-🌐 **Portfolio:** [ayohost.site](https://ayohost.site)
+🌐 **Portfolio:** [ayomikuntechies.site](https://ayomikuntechies.site)
 
 ---
 
